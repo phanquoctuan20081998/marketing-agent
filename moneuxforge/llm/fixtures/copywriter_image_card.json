@@ -1,0 +1,26 @@
+{
+  "region": "VN",
+  "language": "vi",
+  "format": "image_card",
+  "angle_id": "no-money-where-it-goes",
+  "hook": "Bạn không nghèo vì lương thấp",
+  "core_message": "Hầu hết người trẻ không biết tiền của mình đang chảy đi đâu mỗi tháng. Moneux giúp bạn nhìn rõ bức tranh tài chính trong 60 giây.",
+  "cta": "Tìm 'Moneux' trên App Store để xem điểm tài chính của bạn",
+  "post_description": "Không phải lúc nào vấn đề cũng là lương thấp. Thử nhìn lại dòng tiền của bạn với Moneux.",
+  "compliance": {
+    "exposes_real_money": false,
+    "promises_returns": false,
+    "flags": []
+  },
+  "image_plan": {
+    "render_mode": "template",
+    "template_id": "score_card",
+    "template_data": {
+      "score": 72,
+      "label": "Điểm sức khỏe tài chính",
+      "caption": "Bạn đang ở mức Khá — còn nhiều khoảng để tối ưu"
+    },
+    "gen_prompt": null,
+    "aspect_ratio": "4:5"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "region": "VN",
+  "language": "vi",
+  "format": "image_carousel",
+  "angle_id": "5-money-mistakes-listicle",
+  "hook": "5 sai lầm khiến bạn nghèo hoài mà chẳng biết vì sao",
+  "core_message": "Hầu hết người trẻ mắc ít nhất 1 trong những sai lầm này mỗi tháng mà không nhận ra.",
+  "cta": "Tìm Moneux trên App Store để biết bạn đang ở đâu",
+  "post_description": "Có những lỗi tiền bạc nhỏ nhưng lặp lại mỗi tháng. Lưu lại để tự check mình đang mắc lỗi nào.",
+  "compliance": {
+    "exposes_real_money": false,
+    "promises_returns": false,
+    "flags": []
+  },
+  "image_plan": {
+    "render_mode": "template_illustrated",
+    "template_id": "carousel_5",
+    "template_data": {
+      "slides": [
+        {
+          "title": "Sai lầm #1",
+          "body": "Không biết tiền lương \"bay\" đi đâu mỗi tháng",
+          "scene_description": "grainy phone-flash photo of a young adult sitting on a bathroom floor looking at a phone, rough handwritten words on the mirror, dark room, high contrast, no logos"
+        },
+        {
+          "title": "Sai lầm #2",
+          "body": "Mua trước trả sau, không cộng tổng nợ lại bao giờ",
+          "scene_description": "raw tabletop flash photo of small anonymous purchase objects stacked beside crumpled receipts with no numbers, bold marker text on a cardboard sign, gritty shadows"
+        },
+        {
+          "title": "Sai lầm #3",
+          "body": "Không có quỹ khẩn cấp — một cú sốc nhỏ cũng đủ đảo lộn",
+          "scene_description": "night street snapshot of a person holding a cardboard sign under a dim light, the sign carries short bold text, rough grain, imperfect framing"
+        },
+        {
+          "title": "Sai lầm #4",
+          "body": "Tiêu theo cảm xúc vì lướt mạng thấy người khác có",
+          "scene_description": "close phone-flash photo of a phone held toward camera with large short text on screen, face partly hidden in shadow, raw social grid mood"
+        },
+        {
+          "title": "Theo dõi tiền không cần phức tạp",
+          "body": "Moneux cho bạn thấy rõ bức tranh tài chính trong 60 giây — tìm 'Moneux' trên App Store",
+          "scene_description": "person at night holding a plain white t-shirt toward camera with large short text printed on it, black background, flash-lit fabric texture, no dashboard"
+        }
+      ]
+    },
+    "gen_prompt": null,
+    "aspect_ratio": "4:5"
+  }
+}

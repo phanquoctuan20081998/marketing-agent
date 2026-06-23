@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="card"{% if bg_image_data_uri %} style="background-image: linear-gradient(160deg, rgba(244,118,47,0.32) 0%, rgba(132,38,217,0.52) 48%, rgba(23,0,36,0.88) 100%), url('{{ bg_image_data_uri }}'); background-size: cover; background-position: center;"{% endif %}>
+  <div class="quote-hook">"{{ hook }}"</div>
+  <div class="quote-attribution">{{ attribution }}</div>
+</div>
+{% endblock %}

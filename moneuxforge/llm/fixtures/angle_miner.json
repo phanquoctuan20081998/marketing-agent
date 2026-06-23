@@ -1,0 +1,36 @@
+{
+  "angles": [
+    {
+      "id": "no-money-where-it-goes",
+      "pain": "Cảm giác hết tiền cuối tháng mà không hiểu tiền đã đi đâu",
+      "hook_seed": "Bạn không nghèo vì lương thấp",
+      "style": "direct_pain",
+      "format_fit": ["image_card", "video_short"],
+      "region_fit": ["VN", "JP", "US", "EU"]
+    },
+    {
+      "id": "no-emergency-fund",
+      "pain": "Không có quỹ khẩn cấp, một cú sốc nhỏ cũng đủ đảo lộn cuộc sống",
+      "hook_seed": "Mất việc ngày mai, bạn sống được mấy tháng?",
+      "style": "direct_pain",
+      "format_fit": ["image_card", "image_carousel"],
+      "region_fit": ["VN", "JP", "US", "EU"]
+    },
+    {
+      "id": "impulse-buy-regret-narrative",
+      "pain": "Mua 1 món nhỏ tưởng vô hại nhưng hoá ra góp phần làm âm cả tháng",
+      "hook_seed": "Sao tháng này lại âm tiền nữa...",
+      "style": "indirect_narrative",
+      "format_fit": ["video_short"],
+      "region_fit": ["VN", "JP", "US", "EU"]
+    },
+    {
+      "id": "5-money-mistakes-listicle",
+      "pain": "Mắc sai lầm tài chính lặp lại mỗi tháng mà không nhận ra",
+      "hook_seed": "5 sai lầm khiến bạn nghèo hoài mà chẳng biết vì sao",
+      "style": "listicle",
+      "format_fit": ["image_carousel"],
+      "region_fit": ["VN", "JP", "US", "EU"]
+    }
+  ]
+}

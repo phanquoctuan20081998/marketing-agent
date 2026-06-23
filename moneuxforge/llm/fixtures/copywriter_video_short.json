@@ -1,0 +1,52 @@
+{
+  "region": "VN",
+  "language": "vi",
+  "format": "video_short",
+  "angle_id": "impulse-buy-regret-narrative",
+  "hook": "Sao tháng này lại âm tiền nữa...",
+  "core_message": "Không phải cái váy làm bạn nghèo. Mà là không biết tiền đã đi đâu.",
+  "cta": "Tìm Moneux trên App Store",
+  "post_description": "Cảm giác hết tiền thường không đến từ một món duy nhất. Moneux giúp bạn nhìn lại toàn bộ dòng tiền rõ hơn.",
+  "compliance": {
+    "exposes_real_money": false,
+    "promises_returns": false,
+    "flags": []
+  },
+  "script": {
+    "hook_3s": "Sao tháng này lại âm tiền nữa...",
+    "beats": [
+      {
+        "t": 0,
+        "vo": "Sao tháng này lại âm tiền nữa...",
+        "on_screen": "Sao tháng này lại âm tiền nữa...",
+        "scene_description": "grainy phone-flash bedroom photo of a young adult looking at a phone, short handwritten text on a mirror behind them, dark honest mood, no logos"
+      },
+      {
+        "t": 4,
+        "vo": "Mình chỉ mua một cái váy thôi mà.",
+        "on_screen": "Mình chỉ mua 1 cái váy thôi mà...",
+        "scene_description": "close raw photo of a hand holding a phone with abstract shopping UI and no brands, bold short text shown on the phone screen, flash glare"
+      },
+      {
+        "t": 9,
+        "vo": "Nhưng hoá ra không chỉ có cái váy.",
+        "on_screen": "Không phải cái váy làm bạn nghèo...",
+        "scene_description": "gritty tabletop photo of many small anonymous objects and blank receipts with no numbers, cardboard sign with rough marker text, high contrast"
+      },
+      {
+        "t": 14,
+        "vo": "Mà là không biết tiền đã đi đâu.",
+        "on_screen": "...mà là không biết tiền đã đi đâu.",
+        "scene_description": "night street photo of a person holding a note toward camera with short bold text, phone flashlight lighting, rough grain, emotionally direct"
+      },
+      {
+        "t": 19,
+        "vo": "Moneux giúp mình thấy rõ điều đó, trước khi nó thành vấn đề.",
+        "on_screen": "Tìm Moneux trên App Store",
+        "scene_description": "person holding a plain shirt toward camera with large short text printed on it, black background, flash-lit fabric, no app dashboard, no logo"
+      }
+    ],
+    "broll_keywords": ["phone screen", "online shopping", "banking app"],
+    "duration_sec": 24
+  }
+}

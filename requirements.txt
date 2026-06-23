@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+apscheduler
+openai
+playwright
+jinja2
+python-dotenv
+pytest
+httpx

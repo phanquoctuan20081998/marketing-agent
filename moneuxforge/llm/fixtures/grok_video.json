@@ -1,0 +1,4 @@
+{
+  "fixture_placeholder": true,
+  "note": "Offline placeholder. In live mode, the Grok video stage should return video_base64 or video_url."
+}

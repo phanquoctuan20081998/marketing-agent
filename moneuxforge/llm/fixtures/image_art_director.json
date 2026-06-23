@@ -1,0 +1,6 @@
+{
+  "gen_prompt": "Clean modern orange, purple, and dark purple gradient illustration background, subtle personal finance motif, soft geometric shapes, ivory highlights, minimal, brand-safe, no text, no logos, vertical 4:5 composition, no blue color palette",
+  "negative": "no real currency symbols, no real logos, no readable numbers, no people, no text",
+  "aspect_ratio": "4:5",
+  "model_hint": "flash-image"
+}

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>{{ inline_css }}</style>
+</head>
+<body>
+  <div class="brand">
+    {% if logo_data_uri %}
+      <img src="{{ logo_data_uri }}" alt="moneux">
+    {% else %}
+      moneux
+    {% endif %}
+  </div>
+  {% block content %}{% endblock %}
+</body>
+</html>
